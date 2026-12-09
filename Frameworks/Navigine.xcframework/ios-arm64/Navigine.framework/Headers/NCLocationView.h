@@ -16,6 +16,18 @@ NS_ASSUME_NONNULL_BEGIN
 
 @protocol NCPickListener;
 
+@class NCLocationView;
+
+/**
+ * Screen-space overlay composited by the C++ map renderer.
+ * The context is in points, origin at the top left, as in drawRect:.
+ */
+@protocol NCLocationViewPaintDelegate <NSObject>
+- (void)locationView:(NCLocationView *)view
+     drawOverlayRect:(CGRect)rect
+             context:(CGContextRef)context;
+@end
+
 /**
  * @file NCLocationView.h
  * @brief @copybrief NCLocationView
@@ -61,6 +73,19 @@ DEFAULT_EXPORT_ATTRIBUTE
  * Class is used to interact with the view.
  */
 @property (nonatomic, readonly) NCLocationWindow* locationWindow;
+
+/**
+ * Ask the map to build a frame. drawOverlayRect:context: runs from that frame.
+ */
+- (void)updateOverlay;
+
+/**
+ * Override to draw in points, origin at the top left, as in drawRect:.
+ * The map calls this from its frame. The base class allocates nothing.
+ */
+- (void)drawOverlayRect:(CGRect)rect context:(CGContextRef)context;
+
+@property (nonatomic, weak, nullable) id<NCLocationViewPaintDelegate> paintDelegate;
 
 @end
 

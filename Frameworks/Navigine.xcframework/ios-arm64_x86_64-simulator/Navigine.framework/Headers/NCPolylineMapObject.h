@@ -17,21 +17,28 @@ DEFAULT_EXPORT_ATTRIBUTE
 
 /**
  * Method is used to specify the source polyline of the object.
+ * A longer polyline on the same floor that starts with the current vertices
+ * keeps the existing mesh and appends the tail. Any other change replaces the line.
  * @param polyline Metrics coordinates of the polyline ``NCLocationPolyline``.
  * @return true if the operation is successful, false otherwise.
  *
  * @discussion Example:
  * @code
- * // Set polyline geometry
- * NSArray<NCGlobalPoint *> *polylinePoints = @[
+ * // Set polyline geometry. A longer line with the same prefix extends it.
+ * NSMutableArray<NCGlobalPoint *> *polylinePoints = [NSMutableArray arrayWithObjects:
  *    [[NCGlobalPoint alloc] initWithLatitude:100.0 longitude:200.0],
  *    [[NCGlobalPoint alloc] initWithLatitude:150.0 longitude:250.0],
  *    [[NCGlobalPoint alloc] initWithLatitude:200.0 longitude:300.0],
  *    [[NCGlobalPoint alloc] initWithLatitude:250.0 longitude:350.0],
- * ];
- *        NCLocationPolyline *polyline = [[NCLocationPolyline alloc] initWithPoints:polylinePoints sublocationId:@(0)];
+ *    nil];
+ * NCLocationPolyline *polyline = [[NCLocationPolyline alloc] initWithPoints:polylinePoints sublocationId:@(0)];
  * BOOL polylineSuccess = [polylineObject setPolyLine:polyline];
  * NSLog(@"Set polyline with %lu points: %@", (unsigned long)polylinePoints.count, polylineSuccess ? @"YES" : @"NO");
+ * [polylinePoints addObject:[[NCGlobalPoint alloc] initWithLatitude:300.0 longitude:400.0]];
+ * [polylinePoints addObject:[[NCGlobalPoint alloc] initWithLatitude:350.0 longitude:450.0]];
+ * [polylinePoints addObject:[[NCGlobalPoint alloc] initWithLatitude:400.0 longitude:500.0]];
+ * BOOL extended = [polylineObject setPolyLine:[[NCLocationPolyline alloc] initWithPoints:polylinePoints sublocationId:@(0)]];
+ * NSLog(@"Extended polyline: %@", extended ? @"YES" : @"NO");
  * @endcode
  */
 - (BOOL)setPolyLine:(nonnull NCLocationPolyline *)polyline;

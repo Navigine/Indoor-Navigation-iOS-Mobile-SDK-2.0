@@ -9,6 +9,7 @@
 #import "NCMapFilterCondition.h"
 #import "NCMapTheme.h"
 #import "NCOperatingMode.h"
+#import "NCScaleBarAlignment.h"
 #import "NCScreenRect.h"
 #import "NCTileProvider.h"
 #import "NCVisibleRegion.h"
@@ -770,6 +771,28 @@ DEFAULT_EXPORT_ATTRIBUTE
  * @endcode
  */
 @property (nonatomic, nonnull) NCAttributionAlignment * attributionAlignment;
+
+/**
+ * Metric scale bar. Off by default. The label is a 1-2-5 step
+ * (50 m, 100 m, 1 km, …); between steps the bar width changes.
+ *
+ * @discussion Example:
+ * @code
+ * [_locationWindow setScaleBarEnabled:YES];
+ * @endcode
+ */
+@property (nonatomic) BOOL scaleBarEnabled;
+
+/**
+ * Screen corner of the scale bar ``NCScaleBarAlignment``.
+ * Default: left + bottom.
+ *
+ * @discussion Example:
+ * @code
+ * [_locationWindow setScaleBarAlignment:scaleAlignment];
+ * @endcode
+ */
+@property (nonatomic, nonnull) NCScaleBarAlignment * scaleBarAlignment;
 
 /**
  * Specifies the zoom level of the location view, in pixels per meter.

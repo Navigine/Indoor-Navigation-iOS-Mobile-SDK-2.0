@@ -109,7 +109,7 @@ DEFAULT_EXPORT_ATTRIBUTE
      floorConfig:(nullable NCFloorSelectorViewConfig *)floorConfig;
 
 /** @brief View config (visibility). Can be changed at runtime. */
-@property (nonatomic, strong) NCDefaultNavigationViewConfig *viewConfig;
+@property (nonatomic, strong) NCDefaultNavigineViewConfig *viewConfig;
 /** @brief Zoom controls config. Can be changed at runtime. */
 @property (nonatomic, strong) NCZoomControlsConfig *zoomControlsConfig;
 /** @brief Follow me button config. Can be changed at runtime. */

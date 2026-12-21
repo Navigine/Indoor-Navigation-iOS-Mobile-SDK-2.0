@@ -50,16 +50,17 @@ $ gem install cocoapods
 
 > CocoaPods 0.39.0+ is required to build Navigine 2.0.0+.
 
+CocoaPods trunk no longer accepts new releases. Install Navigine from this repository and pin the version you need.
+
 #### Podfile
 
 To integrate Navigine into your Xcode project using CocoaPods, specify it in your `Podfile`:
 
 ```ruby
-source 'https://github.com/CocoaPods/Specs.git'
-platform :ios, '12.0'
+platform :ios, '13.0'
 
 target 'TargetName' do
-pod 'Navigine'
+  pod 'Navigine', :git => 'https://github.com/Navigine/Indoor-Navigation-iOS-Mobile-SDK-2.0.git', :tag => 'v.2.25.2'
 end
 ```
 

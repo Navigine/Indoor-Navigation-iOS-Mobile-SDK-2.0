@@ -58,27 +58,6 @@ jobs:
           git tag "${VERSION}"
           git push origin "${VERSION}"
 
-  publish-cocoapods:
-    name: Publish to CocoaPods
-    needs: create-release
-    runs-on: macos-latest
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Install CocoaPods
-        run: |
-          gem install cocoapods
-
-      - name: Lint podspec
-        run: pod lib lint Navigine.podspec --allow-warnings
-
-      - name: Publish to CocoaPods
-        env:
-          COCOAPODS_TRUNK_TOKEN: ${{ secrets.COCOAPODS_TRUNK_TOKEN }}
-        run: |
-          pod trunk push Navigine.podspec --allow-warnings
-
   publish-spm:
     name: Validate Swift Package
     needs: create-release

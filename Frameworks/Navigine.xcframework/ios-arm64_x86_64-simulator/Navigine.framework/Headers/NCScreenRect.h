@@ -12,25 +12,25 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCScreenRect : NSObject
 
-/** 
- * Default constructor for class NCScreenRect 
+/**
+ * Default constructor for class NCScreenRect
  */
 - (nonnull instancetype)initWithTopLeft:(CGPoint)topLeft
                             bottomRight:(CGPoint)bottomRight;
 
-/** 
- * Factory method for class NCScreenRect 
+/**
+ * Factory method for class NCScreenRect
  */
 + (nonnull instancetype)screenRectWithTopLeft:(CGPoint)topLeft
                                   bottomRight:(CGPoint)bottomRight;
 
 /**
- * Top-left corner ``NCScreenPoint``.
+ * Top-left corner ``CGPoint``.
  */
 @property (nonatomic, readonly) CGPoint topLeft;
 
 /**
- * Bottom-right corner ``NCScreenPoint``.
+ * Bottom-right corner ``CGPoint``.
  */
 @property (nonatomic, readonly) CGPoint bottomRight;
 

@@ -16,8 +16,8 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCTileProvider : NSObject
 
-/** 
- * Default constructor for class NCTileProvider 
+/**
+ * Default constructor for class NCTileProvider
  */
 - (nonnull instancetype)initWithSchema:(NCTileSchema)schema
                                   http:(nullable NCHttpTileSource *)http
@@ -27,8 +27,8 @@ DEFAULT_EXPORT_ATTRIBUTE
                            attribution:(nullable NSString *)attribution
                                   kind:(NCTileKind)kind;
 
-/** 
- * Factory method for class NCTileProvider 
+/**
+ * Factory method for class NCTileProvider
  */
 + (nonnull instancetype)tileProviderWithSchema:(NCTileSchema)schema
                                           http:(nullable NCHttpTileSource *)http
@@ -38,16 +38,16 @@ DEFAULT_EXPORT_ATTRIBUTE
                                    attribution:(nullable NSString *)attribution
                                           kind:(NCTileKind)kind;
 
-/** 
- * Default constructor for class NCTileProvider 
+/**
+ * Default constructor for class NCTileProvider
  */
 - (nonnull instancetype)initWithSchema:(NCTileSchema)schema
                                   http:(nullable NCHttpTileSource *)http
                                mbtiles:(nullable NCMbtilesTileSource *)mbtiles
                            attribution:(nullable NSString *)attribution;
 
-/** 
- * Factory method for class NCTileProvider 
+/**
+ * Factory method for class NCTileProvider
  */
 + (nonnull instancetype)tileProviderWithSchema:(NCTileSchema)schema
                                           http:(nullable NCHttpTileSource *)http

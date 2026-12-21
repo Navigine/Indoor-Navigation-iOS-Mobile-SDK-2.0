@@ -16,14 +16,14 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCBoundingBox : NSObject
 
-/** 
- * Default constructor for class NCBoundingBox 
+/**
+ * Default constructor for class NCBoundingBox
  */
 - (nonnull instancetype)initWithBottomLeft:(nonnull NCGlobalPoint *)bottomLeft
                                   topRight:(nonnull NCGlobalPoint *)topRight;
 
-/** 
- * Factory method for class NCBoundingBox 
+/**
+ * Factory method for class NCBoundingBox
  */
 + (nonnull instancetype)boundingBoxWithBottomLeft:(nonnull NCGlobalPoint *)bottomLeft
                                          topRight:(nonnull NCGlobalPoint *)topRight;

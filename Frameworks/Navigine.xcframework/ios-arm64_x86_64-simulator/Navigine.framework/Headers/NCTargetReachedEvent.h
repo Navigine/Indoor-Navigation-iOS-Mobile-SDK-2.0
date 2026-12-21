@@ -9,14 +9,14 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCTargetReachedEvent : NSObject
 
-/** 
- * Default constructor for class NCTargetReachedEvent 
+/**
+ * Default constructor for class NCTargetReachedEvent
  */
 - (nonnull instancetype)initWithIndex:(int64_t)index
                                 point:(nonnull NCLocationPoint *)point;
 
-/** 
- * Factory method for class NCTargetReachedEvent 
+/**
+ * Factory method for class NCTargetReachedEvent
  */
 + (nonnull instancetype)targetReachedEventWithIndex:(int64_t)index
                                               point:(nonnull NCLocationPoint *)point;

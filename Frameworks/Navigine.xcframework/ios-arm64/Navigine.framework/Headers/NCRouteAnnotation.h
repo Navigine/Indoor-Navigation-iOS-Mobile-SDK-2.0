@@ -6,8 +6,8 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCRouteAnnotation : NSObject
 
-/** 
- * Default constructor for class NCRouteAnnotation 
+/**
+ * Default constructor for class NCRouteAnnotation
  */
 - (nonnull instancetype)initWithType:(NCRouteAnnotationType)type
                                point:(nonnull NCGlobalPoint *)point
@@ -15,8 +15,8 @@ DEFAULT_EXPORT_ATTRIBUTE
                              advance:(float)advance
                                title:(nullable NSString *)title;
 
-/** 
- * Factory method for class NCRouteAnnotation 
+/**
+ * Factory method for class NCRouteAnnotation
  */
 + (nonnull instancetype)routeAnnotationWithType:(NCRouteAnnotationType)type
                                           point:(nonnull NCGlobalPoint *)point

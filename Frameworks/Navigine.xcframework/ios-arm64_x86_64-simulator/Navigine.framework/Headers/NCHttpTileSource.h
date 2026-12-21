@@ -13,15 +13,15 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCHttpTileSource : NSObject
 
-/** 
- * Default constructor for class NCHttpTileSource 
+/**
+ * Default constructor for class NCHttpTileSource
  */
 - (nonnull instancetype)initWithUrlTemplate:(nonnull NSString *)urlTemplate
                                     headers:(nullable NSDictionary<NSString *, NSString *> *)headers
                             queryParameters:(nullable NSDictionary<NSString *, NSString *> *)queryParameters;
 
-/** 
- * Factory method for class NCHttpTileSource 
+/**
+ * Factory method for class NCHttpTileSource
  */
 + (nonnull instancetype)httpTileSourceWithUrlTemplate:(nonnull NSString *)urlTemplate
                                               headers:(nullable NSDictionary<NSString *, NSString *> *)headers

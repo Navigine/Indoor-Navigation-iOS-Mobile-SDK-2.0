@@ -138,6 +138,7 @@ DEFAULT_EXPORT_ATTRIBUTE
  */
 - (BOOL)setAlpha:(float)alpha;
 
+
 /**
  * Tells if this object is valid or not. Any method called on an invalid
  * object will throw an exception. The object becomes invalid only on UI

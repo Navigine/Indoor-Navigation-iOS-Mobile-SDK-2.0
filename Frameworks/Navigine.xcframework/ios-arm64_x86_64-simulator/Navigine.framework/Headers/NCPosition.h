@@ -10,8 +10,8 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCPosition : NSObject
 
-/** 
- * Default constructor for class NCPosition 
+/**
+ * Default constructor for class NCPosition
  */
 - (nonnull instancetype)initWithPoint:(nonnull NCGlobalPoint *)point
                              accuracy:(double)accuracy
@@ -20,8 +20,8 @@ DEFAULT_EXPORT_ATTRIBUTE
                         locationPoint:(nullable NCLocationPoint *)locationPoint
                       locationHeading:(nullable NSNumber *)locationHeading;
 
-/** 
- * Factory method for class NCPosition 
+/**
+ * Factory method for class NCPosition
  */
 + (nonnull instancetype)positionWithPoint:(nonnull NCGlobalPoint *)point
                                  accuracy:(double)accuracy
@@ -91,7 +91,7 @@ DEFAULT_EXPORT_ATTRIBUTE
 @property (nonatomic, readonly, nullable) NSNumber * headingAccuracy;
 
 /**
- * position in metrics coordinates at calculated location and sublocation @see LocationPoint
+ * position in metrics coordinates at calculated location and sublocation ``NCLocationPoint``
  *
  * @discussion Example:
  * @code

@@ -163,6 +163,7 @@ DEFAULT_EXPORT_ATTRIBUTE
  */
 - (BOOL)setPriority:(float)priority;
 
+
 /**
  * Tells if this object is valid or not. Any method called on an invalid
  * object will throw an exception. The object becomes invalid only on UI

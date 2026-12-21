@@ -8,14 +8,14 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCTransitionEntryEvent : NSObject
 
-/** 
- * Default constructor for class NCTransitionEntryEvent 
+/**
+ * Default constructor for class NCTransitionEntryEvent
  */
 - (nonnull instancetype)initWithFrom:(int64_t)from
                                   to:(int64_t)to;
 
-/** 
- * Factory method for class NCTransitionEntryEvent 
+/**
+ * Factory method for class NCTransitionEntryEvent
  */
 + (nonnull instancetype)transitionEntryEventWithFrom:(int64_t)from
                                                   to:(int64_t)to;

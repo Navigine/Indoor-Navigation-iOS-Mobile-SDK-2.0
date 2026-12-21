@@ -10,16 +10,16 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCPointSprite : NSObject
 
-/** 
- * Default constructor for class NCPointSprite 
+/**
+ * Default constructor for class NCPointSprite
  */
 - (nonnull instancetype)initWithPosition:(nonnull NCGlobalPoint *)position
                                  heading:(float)heading
                                    color:(nonnull UIColor *)color
                                     size:(float)size;
 
-/** 
- * Factory method for class NCPointSprite 
+/**
+ * Factory method for class NCPointSprite
  */
 + (nonnull instancetype)pointSpriteWithPosition:(nonnull NCGlobalPoint *)position
                                         heading:(float)heading

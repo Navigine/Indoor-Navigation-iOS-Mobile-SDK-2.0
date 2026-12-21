@@ -13,14 +13,14 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCMapFilterCondition : NSObject
 
-/** 
- * Default constructor for class NCMapFilterCondition 
+/**
+ * Default constructor for class NCMapFilterCondition
  */
 - (nonnull instancetype)initWithProperty:(nonnull NSString *)property
                                   values:(nonnull NSArray<NSString *> *)values;
 
-/** 
- * Factory method for class NCMapFilterCondition 
+/**
+ * Factory method for class NCMapFilterCondition
  */
 + (nonnull instancetype)mapFilterConditionWithProperty:(nonnull NSString *)property
                                                 values:(nonnull NSArray<NSString *> *)values;

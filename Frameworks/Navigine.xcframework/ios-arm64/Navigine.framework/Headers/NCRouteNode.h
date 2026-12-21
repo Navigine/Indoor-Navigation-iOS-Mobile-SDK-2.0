@@ -10,16 +10,16 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCRouteNode : NSObject
 
-/** 
- * Default constructor for class NCRouteNode 
+/**
+ * Default constructor for class NCRouteNode
  */
 - (nonnull instancetype)initWithPoint:(nonnull NCLocationPoint *)point
                                weight:(float)weight
                              distance:(float)distance
                                events:(nonnull NSArray<NCRouteEvent *> *)events;
 
-/** 
- * Factory method for class NCRouteNode 
+/**
+ * Factory method for class NCRouteNode
  */
 + (nonnull instancetype)routeNodeWithPoint:(nonnull NCLocationPoint *)point
                                     weight:(float)weight

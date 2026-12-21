@@ -18,14 +18,14 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCLocationPolyline : NSObject
 
-/** 
- * Default constructor for class NCLocationPolyline 
+/**
+ * Default constructor for class NCLocationPolyline
  */
 - (nonnull instancetype)initWithPoints:(nonnull NSArray<NCGlobalPoint *> *)points
                          sublocationId:(nullable NSNumber *)sublocationId;
 
-/** 
- * Factory method for class NCLocationPolyline 
+/**
+ * Factory method for class NCLocationPolyline
  */
 + (nonnull instancetype)locationPolylineWithPoints:(nonnull NSArray<NCGlobalPoint *> *)points
                                      sublocationId:(nullable NSNumber *)sublocationId;

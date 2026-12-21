@@ -19,4 +19,3 @@
  * @endcode
  */
 typedef void (^NCCameraCallback)(BOOL completed);
-

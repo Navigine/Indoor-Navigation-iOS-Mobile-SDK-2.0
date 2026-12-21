@@ -18,14 +18,14 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCSegment : NSObject
 
-/** 
- * Default constructor for class NCSegment 
+/**
+ * Default constructor for class NCSegment
  */
 - (nonnull instancetype)initWithStart:(nonnull NCPoint *)start
                                   end:(nonnull NCPoint *)end;
 
-/** 
- * Factory method for class NCSegment 
+/**
+ * Factory method for class NCSegment
  */
 + (nonnull instancetype)segmentWithStart:(nonnull NCPoint *)start
                                      end:(nonnull NCPoint *)end;

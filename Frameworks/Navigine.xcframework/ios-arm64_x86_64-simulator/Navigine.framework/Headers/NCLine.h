@@ -9,13 +9,13 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCLine : NSObject
 
-/** 
- * Default constructor for class NCLine 
+/**
+ * Default constructor for class NCLine
  */
 - (nonnull instancetype)initWithSegments:(nonnull NSArray<NCSegment *> *)segments;
 
-/** 
- * Factory method for class NCLine 
+/**
+ * Factory method for class NCLine
  */
 + (nonnull instancetype)lineWithSegments:(nonnull NSArray<NCSegment *> *)segments;
 

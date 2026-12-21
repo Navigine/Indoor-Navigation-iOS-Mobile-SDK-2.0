@@ -16,27 +16,27 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCRouteOptions : NSObject
 
-/** 
- * Default constructor for class NCRouteOptions 
+/**
+ * Default constructor for class NCRouteOptions
  */
 - (nonnull instancetype)initWithSmoothRadius:(double)smoothRadius
                        maxProjectionDistance:(double)maxProjectionDistance
                                   maxAdvance:(double)maxAdvance;
 
-/** 
- * Factory method for class NCRouteOptions 
+/**
+ * Factory method for class NCRouteOptions
  */
 + (nonnull instancetype)routeOptionsWithSmoothRadius:(double)smoothRadius
                                maxProjectionDistance:(double)maxProjectionDistance
                                           maxAdvance:(double)maxAdvance;
 
-/** 
- * Default constructor for class NCRouteOptions 
+/**
+ * Default constructor for class NCRouteOptions
  */
 - (nonnull instancetype)init;
 
-/** 
- * Factory method for class NCRouteOptions 
+/**
+ * Factory method for class NCRouteOptions
  */
 + (nonnull instancetype)routeOptions;
 

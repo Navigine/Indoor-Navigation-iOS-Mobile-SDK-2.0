@@ -10,15 +10,15 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCSensorMeasurement : NSObject
 
-/** 
- * Default constructor for class NCSensorMeasurement 
+/**
+ * Default constructor for class NCSensorMeasurement
  */
 - (nonnull instancetype)initWithType:(NCSensorType)type
                               values:(nonnull NCVector3d *)values
                                 time:(int64_t)time;
 
-/** 
- * Factory method for class NCSensorMeasurement 
+/**
+ * Factory method for class NCSensorMeasurement
  */
 + (nonnull instancetype)sensorMeasurementWithType:(NCSensorType)type
                                            values:(nonnull NCVector3d *)values
@@ -59,7 +59,5 @@ DEFAULT_EXPORT_ATTRIBUTE
  * @endcode
  */
 @property (nonatomic, readonly) int64_t time;
-
-- (NSComparisonResult)compare:(nonnull NCSensorMeasurement *)other;
 
 @end

@@ -10,8 +10,8 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCTitleStyle : NSObject
 
-/** 
- * Default constructor for class NCTitleStyle 
+/**
+ * Default constructor for class NCTitleStyle
  */
 - (nonnull instancetype)initWithFontSize:(float)fontSize
                                    color:(nonnull UIColor *)color
@@ -20,8 +20,8 @@ DEFAULT_EXPORT_ATTRIBUTE
                                   anchor:(NCTitleAnchor)anchor
                                  visible:(BOOL)visible;
 
-/** 
- * Factory method for class NCTitleStyle 
+/**
+ * Factory method for class NCTitleStyle
  */
 + (nonnull instancetype)titleStyleWithFontSize:(float)fontSize
                                          color:(nonnull UIColor *)color
@@ -30,13 +30,13 @@ DEFAULT_EXPORT_ATTRIBUTE
                                         anchor:(NCTitleAnchor)anchor
                                        visible:(BOOL)visible;
 
-/** 
- * Default constructor for class NCTitleStyle 
+/**
+ * Default constructor for class NCTitleStyle
  */
 - (nonnull instancetype)init;
 
-/** 
- * Factory method for class NCTitleStyle 
+/**
+ * Factory method for class NCTitleStyle
  */
 + (nonnull instancetype)titleStyle;
 

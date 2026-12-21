@@ -12,14 +12,14 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCRouteEndpoint : NSObject
 
-/** 
- * Default constructor for class NCRouteEndpoint 
+/**
+ * Default constructor for class NCRouteEndpoint
  */
 - (nonnull instancetype)initWithPoint:(nonnull NCGlobalPoint *)point
                         sublocationId:(nullable NSNumber *)sublocationId;
 
-/** 
- * Factory method for class NCRouteEndpoint 
+/**
+ * Factory method for class NCRouteEndpoint
  */
 + (nonnull instancetype)routeEndpointWithPoint:(nonnull NCGlobalPoint *)point
                                  sublocationId:(nullable NSNumber *)sublocationId;

@@ -8,13 +8,13 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCPolyline : NSObject
 
-/** 
- * Default constructor for class NCPolyline 
+/**
+ * Default constructor for class NCPolyline
  */
 - (nonnull instancetype)initWithPoints:(nonnull NSArray<NCPoint *> *)points;
 
-/** 
- * Factory method for class NCPolyline 
+/**
+ * Factory method for class NCPolyline
  */
 + (nonnull instancetype)polylineWithPoints:(nonnull NSArray<NCPoint *> *)points;
 

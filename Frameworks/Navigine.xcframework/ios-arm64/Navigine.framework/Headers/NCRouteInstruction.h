@@ -13,8 +13,8 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCRouteInstruction : NSObject
 
-/** 
- * Default constructor for class NCRouteInstruction 
+/**
+ * Default constructor for class NCRouteInstruction
  */
 - (nonnull instancetype)initWithType:(NCRouteAnnotationType)type
                                point:(nonnull NCGlobalPoint *)point
@@ -22,8 +22,8 @@ DEFAULT_EXPORT_ATTRIBUTE
                             distance:(float)distance
                                title:(nullable NSString *)title;
 
-/** 
- * Factory method for class NCRouteInstruction 
+/**
+ * Factory method for class NCRouteInstruction
  */
 + (nonnull instancetype)routeInstructionWithType:(NCRouteAnnotationType)type
                                            point:(nonnull NCGlobalPoint *)point

@@ -9,8 +9,8 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCSignalMeasurement : NSObject
 
-/** 
- * Default constructor for class NCSignalMeasurement 
+/**
+ * Default constructor for class NCSignalMeasurement
  */
 - (nonnull instancetype)initWithType:(NCSignalType)type
                                   id:(nonnull NSString *)id
@@ -18,8 +18,8 @@ DEFAULT_EXPORT_ATTRIBUTE
                             distance:(float)distance
                                 time:(int64_t)time;
 
-/** 
- * Factory method for class NCSignalMeasurement 
+/**
+ * Factory method for class NCSignalMeasurement
  */
 + (nonnull instancetype)signalMeasurementWithType:(NCSignalType)type
                                                id:(nonnull NSString *)id
@@ -86,7 +86,5 @@ DEFAULT_EXPORT_ATTRIBUTE
  * @endcode
  */
 @property (nonatomic, readonly) int64_t time;
-
-- (NSComparisonResult)compare:(nonnull NCSignalMeasurement *)other;
 
 @end

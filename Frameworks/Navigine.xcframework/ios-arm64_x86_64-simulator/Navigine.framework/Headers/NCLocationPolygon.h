@@ -33,15 +33,15 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCLocationPolygon : NSObject
 
-/** 
- * Default constructor for class NCLocationPolygon 
+/**
+ * Default constructor for class NCLocationPolygon
  */
 - (nonnull instancetype)initWithPoints:(nonnull NSArray<NCGlobalPoint *> *)points
                          sublocationId:(nullable NSNumber *)sublocationId
                             innerRings:(nonnull NSArray<NSArray<NCGlobalPoint *> *> *)innerRings;
 
-/** 
- * Factory method for class NCLocationPolygon 
+/**
+ * Factory method for class NCLocationPolygon
  */
 + (nonnull instancetype)locationPolygonWithPoints:(nonnull NSArray<NCGlobalPoint *> *)points
                                     sublocationId:(nullable NSNumber *)sublocationId

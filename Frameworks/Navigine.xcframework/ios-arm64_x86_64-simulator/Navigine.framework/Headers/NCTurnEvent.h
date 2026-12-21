@@ -9,14 +9,14 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCTurnEvent : NSObject
 
-/** 
- * Default constructor for class NCTurnEvent 
+/**
+ * Default constructor for class NCTurnEvent
  */
 - (nonnull instancetype)initWithType:(NCTurnType)type
                                angle:(int32_t)angle;
 
-/** 
- * Factory method for class NCTurnEvent 
+/**
+ * Factory method for class NCTurnEvent
  */
 + (nonnull instancetype)turnEventWithType:(NCTurnType)type
                                     angle:(int32_t)angle;

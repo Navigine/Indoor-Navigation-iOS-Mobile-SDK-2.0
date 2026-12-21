@@ -9,8 +9,8 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCZoneEvent : NSObject
 
-/** 
- * Default constructor for class NCZoneEvent 
+/**
+ * Default constructor for class NCZoneEvent
  */
 - (nonnull instancetype)initWithType:(NCZoneEventType)type
                           locationId:(int32_t)locationId
@@ -19,8 +19,8 @@ DEFAULT_EXPORT_ATTRIBUTE
                                 name:(nonnull NSString *)name
                                alias:(nonnull NSString *)alias;
 
-/** 
- * Factory method for class NCZoneEvent 
+/**
+ * Factory method for class NCZoneEvent
  */
 + (nonnull instancetype)zoneEventWithType:(NCZoneEventType)type
                                locationId:(int32_t)locationId

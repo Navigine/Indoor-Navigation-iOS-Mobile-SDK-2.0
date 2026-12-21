@@ -8,15 +8,15 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCLocationInfo : NSObject
 
-/** 
- * Default constructor for class NCLocationInfo 
+/**
+ * Default constructor for class NCLocationInfo
  */
 - (nonnull instancetype)initWithId:(int32_t)id
                            version:(int32_t)version
                               name:(nonnull NSString *)name;
 
-/** 
- * Factory method for class NCLocationInfo 
+/**
+ * Factory method for class NCLocationInfo
  */
 + (nonnull instancetype)locationInfoWithId:(int32_t)id
                                    version:(int32_t)version

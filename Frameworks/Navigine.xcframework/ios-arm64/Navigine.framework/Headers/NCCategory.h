@@ -8,15 +8,15 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCCategory : NSObject
 
-/** 
- * Default constructor for class NCCategory 
+/**
+ * Default constructor for class NCCategory
  */
 - (nonnull instancetype)initWithId:(int32_t)id
                               name:(nonnull NSString *)name
                           imageUrl:(nullable NSString *)imageUrl;
 
-/** 
- * Factory method for class NCCategory 
+/**
+ * Factory method for class NCCategory
  */
 + (nonnull instancetype)categoryWithId:(int32_t)id
                                   name:(nonnull NSString *)name

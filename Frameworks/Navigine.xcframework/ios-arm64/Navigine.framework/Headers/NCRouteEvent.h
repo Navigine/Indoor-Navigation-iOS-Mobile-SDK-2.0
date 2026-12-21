@@ -13,8 +13,8 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCRouteEvent : NSObject
 
-/** 
- * Default constructor for class NCRouteEvent 
+/**
+ * Default constructor for class NCRouteEvent
  */
 - (nonnull instancetype)initWithType:(NCRouteEventType)type
                            turnEvent:(nullable NCTurnEvent *)turnEvent
@@ -22,8 +22,8 @@ DEFAULT_EXPORT_ATTRIBUTE
                  transitionExitEvent:(nullable NCTransitionExitEvent *)transitionExitEvent
                   targetReachedEvent:(nullable NCTargetReachedEvent *)targetReachedEvent;
 
-/** 
- * Factory method for class NCRouteEvent 
+/**
+ * Factory method for class NCRouteEvent
  */
 + (nonnull instancetype)routeEventWithType:(NCRouteEventType)type
                                  turnEvent:(nullable NCTurnEvent *)turnEvent

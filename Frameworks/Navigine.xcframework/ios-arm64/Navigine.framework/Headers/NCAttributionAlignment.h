@@ -12,25 +12,25 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCAttributionAlignment : NSObject
 
-/** 
- * Default constructor for class NCAttributionAlignment 
+/**
+ * Default constructor for class NCAttributionAlignment
  */
 - (nonnull instancetype)initWithHorizontalAlignment:(NCAttributionHorizontalAlignment)horizontalAlignment
                                   verticalAlignment:(NCAttributionVerticalAlignment)verticalAlignment;
 
-/** 
- * Factory method for class NCAttributionAlignment 
+/**
+ * Factory method for class NCAttributionAlignment
  */
 + (nonnull instancetype)attributionAlignmentWithHorizontalAlignment:(NCAttributionHorizontalAlignment)horizontalAlignment
                                                   verticalAlignment:(NCAttributionVerticalAlignment)verticalAlignment;
 
-/** 
- * Default constructor for class NCAttributionAlignment 
+/**
+ * Default constructor for class NCAttributionAlignment
  */
 - (nonnull instancetype)init;
 
-/** 
- * Factory method for class NCAttributionAlignment 
+/**
+ * Factory method for class NCAttributionAlignment
  */
 + (nonnull instancetype)attributionAlignment;
 

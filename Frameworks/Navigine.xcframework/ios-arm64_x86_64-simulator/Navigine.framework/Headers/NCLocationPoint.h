@@ -12,15 +12,15 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCLocationPoint : NSObject
 
-/** 
- * Default constructor for class NCLocationPoint 
+/**
+ * Default constructor for class NCLocationPoint
  */
 - (nonnull instancetype)initWithPoint:(nonnull NCPoint *)point
                            locationId:(int32_t)locationId
                         sublocationId:(int32_t)sublocationId;
 
-/** 
- * Factory method for class NCLocationPoint 
+/**
+ * Factory method for class NCLocationPoint
  */
 + (nonnull instancetype)locationPointWithPoint:(nonnull NCPoint *)point
                                     locationId:(int32_t)locationId

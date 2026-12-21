@@ -12,16 +12,16 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCRouteSimulatorSample : NSObject
 
-/** 
- * Default constructor for class NCRouteSimulatorSample 
+/**
+ * Default constructor for class NCRouteSimulatorSample
  */
 - (nonnull instancetype)initWithPoint:(nonnull NCGlobalPoint *)point
                         sublocationId:(nullable NSNumber *)sublocationId
                               advance:(float)advance
                               heading:(float)heading;
 
-/** 
- * Factory method for class NCRouteSimulatorSample 
+/**
+ * Factory method for class NCRouteSimulatorSample
  */
 + (nonnull instancetype)routeSimulatorSampleWithPoint:(nonnull NCGlobalPoint *)point
                                         sublocationId:(nullable NSNumber *)sublocationId

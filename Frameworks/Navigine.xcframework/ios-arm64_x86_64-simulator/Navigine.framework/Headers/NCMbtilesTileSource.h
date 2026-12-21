@@ -10,13 +10,13 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCMbtilesTileSource : NSObject
 
-/** 
- * Default constructor for class NCMbtilesTileSource 
+/**
+ * Default constructor for class NCMbtilesTileSource
  */
 - (nonnull instancetype)initWithPath:(nonnull NSString *)path;
 
-/** 
- * Factory method for class NCMbtilesTileSource 
+/**
+ * Factory method for class NCMbtilesTileSource
  */
 + (nonnull instancetype)mbtilesTileSourceWithPath:(nonnull NSString *)path;
 

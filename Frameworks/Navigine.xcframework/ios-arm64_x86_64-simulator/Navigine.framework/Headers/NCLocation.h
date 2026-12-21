@@ -18,7 +18,6 @@ DEFAULT_EXPORT_ATTRIBUTE
  * Method returns location elevation graph ``NCElevationGraph``
  * for specified tag
  * @param tag Graph tag in CMS
- * @return Elevation graph instance or `null`.
  * @return ``NCElevationGraph`` of the current location with the specified tag, if it exists. If elevation graph with the specified tag doesn't exist, function returns null.
  *
  * @discussion Example:
@@ -166,6 +165,7 @@ DEFAULT_EXPORT_ATTRIBUTE
  * @endcode
  */
 @property (nonatomic, readonly) BOOL modified;
+
 
 /**
  * Tells if this object is valid or not. Any method called on an invalid

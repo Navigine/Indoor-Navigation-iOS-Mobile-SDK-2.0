@@ -12,16 +12,16 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCVisibleRegion : NSObject
 
-/** 
- * Default constructor for class NCVisibleRegion 
+/**
+ * Default constructor for class NCVisibleRegion
  */
 - (nonnull instancetype)initWithTopLeft:(nonnull NCGlobalPoint *)topLeft
                                topRight:(nonnull NCGlobalPoint *)topRight
                              bottomLeft:(nonnull NCGlobalPoint *)bottomLeft
                             bottomRight:(nonnull NCGlobalPoint *)bottomRight;
 
-/** 
- * Factory method for class NCVisibleRegion 
+/**
+ * Factory method for class NCVisibleRegion
  */
 + (nonnull instancetype)visibleRegionWithTopLeft:(nonnull NCGlobalPoint *)topLeft
                                         topRight:(nonnull NCGlobalPoint *)topRight

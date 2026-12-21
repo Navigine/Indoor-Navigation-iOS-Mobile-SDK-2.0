@@ -15,13 +15,13 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCPolygon : NSObject
 
-/** 
- * Default constructor for class NCPolygon 
+/**
+ * Default constructor for class NCPolygon
  */
 - (nonnull instancetype)initWithPoints:(nonnull NSArray<NCPoint *> *)points;
 
-/** 
- * Factory method for class NCPolygon 
+/**
+ * Factory method for class NCPolygon
  */
 + (nonnull instancetype)polygonWithPoints:(nonnull NSArray<NCPoint *> *)points;
 

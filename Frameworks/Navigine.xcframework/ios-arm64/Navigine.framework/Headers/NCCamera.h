@@ -17,16 +17,16 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCCamera : NSObject
 
-/** 
- * Default constructor for class NCCamera 
+/**
+ * Default constructor for class NCCamera
  */
 - (nonnull instancetype)initWithPoint:(nonnull NCGlobalPoint *)point
                                  zoom:(float)zoom
                              rotation:(float)rotation
                                  tilt:(float)tilt;
 
-/** 
- * Factory method for class NCCamera 
+/**
+ * Factory method for class NCCamera
  */
 + (nonnull instancetype)cameraWithPoint:(nonnull NCGlobalPoint *)point
                                    zoom:(float)zoom

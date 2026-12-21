@@ -36,6 +36,7 @@ DEFAULT_EXPORT_ATTRIBUTE
  */
 - (void)removeRouteListener:(nullable id<NCAsyncRouteListener>)listener;
 
+
 /**
  * Tells if this object is valid or not. Any method called on an invalid
  * object will throw an exception. The object becomes invalid only on UI

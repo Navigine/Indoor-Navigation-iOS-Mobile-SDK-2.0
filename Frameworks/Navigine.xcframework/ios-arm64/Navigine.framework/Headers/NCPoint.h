@@ -17,14 +17,14 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCPoint : NSObject
 
-/** 
- * Default constructor for class NCPoint 
+/**
+ * Default constructor for class NCPoint
  */
 - (nonnull instancetype)initWithX:(float)x
                                 y:(float)y;
 
-/** 
- * Factory method for class NCPoint 
+/**
+ * Factory method for class NCPoint
  */
 + (nonnull instancetype)pointWithX:(float)x
                                  y:(float)y;

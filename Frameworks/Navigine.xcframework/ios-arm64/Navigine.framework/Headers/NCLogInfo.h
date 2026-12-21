@@ -8,8 +8,8 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCLogInfo : NSObject
 
-/** 
- * Default constructor for class NCLogInfo 
+/**
+ * Default constructor for class NCLogInfo
  */
 - (nonnull instancetype)initWithName:(nonnull NSString *)name
                         absolutePath:(nonnull NSString *)absolutePath
@@ -18,8 +18,8 @@ DEFAULT_EXPORT_ATTRIBUTE
                                 date:(nonnull NSString *)date
                  numberOfCheckpoints:(int32_t)numberOfCheckpoints;
 
-/** 
- * Factory method for class NCLogInfo 
+/**
+ * Factory method for class NCLogInfo
  */
 + (nonnull instancetype)logInfoWithName:(nonnull NSString *)name
                            absolutePath:(nonnull NSString *)absolutePath

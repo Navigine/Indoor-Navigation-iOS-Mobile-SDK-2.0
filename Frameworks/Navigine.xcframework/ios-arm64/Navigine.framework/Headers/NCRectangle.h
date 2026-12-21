@@ -14,16 +14,16 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCRectangle : NSObject
 
-/** 
- * Default constructor for class NCRectangle 
+/**
+ * Default constructor for class NCRectangle
  */
 - (nonnull instancetype)initWithX:(int32_t)x
                                 y:(int32_t)y
                             width:(int32_t)width
                            height:(int32_t)height;
 
-/** 
- * Factory method for class NCRectangle 
+/**
+ * Factory method for class NCRectangle
  */
 + (nonnull instancetype)rectangleWithX:(int32_t)x
                                      y:(int32_t)y

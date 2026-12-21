@@ -143,7 +143,7 @@ DEFAULT_EXPORT_ATTRIBUTE
 - (nullable NCLocationManager *)getLocationManager;
 
 /**
- * ``NCNavigationManager`` instance, which could be used for working with the @see Position.
+ * ``NCNavigationManager`` instance, which could be used for working with the ``NCPosition``.
  * @param locationManager ``NCLocationManager`` instance
  * @return ``NCNavigationManager`` instance
  *
@@ -409,6 +409,7 @@ DEFAULT_EXPORT_ATTRIBUTE
  * @endcode
  */
 - (nullable NCLocationListManager *)getLocationListManager;
+
 
 /**
  * Tells if this object is valid or not. Any method called on an invalid

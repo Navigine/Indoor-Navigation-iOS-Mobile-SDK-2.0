@@ -5,8 +5,8 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCRouteProgress : NSObject
 
-/** 
- * Default constructor for class NCRouteProgress 
+/**
+ * Default constructor for class NCRouteProgress
  */
 - (nonnull instancetype)initWithPoint:(nonnull NCGlobalPoint *)point
                         sublocationId:(nullable NSNumber *)sublocationId
@@ -15,8 +15,8 @@ DEFAULT_EXPORT_ATTRIBUTE
                         remainingTime:(float)remainingTime
                              legIndex:(int32_t)legIndex;
 
-/** 
- * Factory method for class NCRouteProgress 
+/**
+ * Factory method for class NCRouteProgress
  */
 + (nonnull instancetype)routeProgressWithPoint:(nonnull NCGlobalPoint *)point
                                  sublocationId:(nullable NSNumber *)sublocationId

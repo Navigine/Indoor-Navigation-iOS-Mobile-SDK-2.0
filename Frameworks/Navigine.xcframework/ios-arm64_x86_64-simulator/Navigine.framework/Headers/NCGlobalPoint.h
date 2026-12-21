@@ -18,14 +18,14 @@
 DEFAULT_EXPORT_ATTRIBUTE
 @interface NCGlobalPoint : NSObject
 
-/** 
- * Default constructor for class NCGlobalPoint 
+/**
+ * Default constructor for class NCGlobalPoint
  */
 - (nonnull instancetype)initWithLatitude:(double)latitude
                                longitude:(double)longitude;
 
-/** 
- * Factory method for class NCGlobalPoint 
+/**
+ * Factory method for class NCGlobalPoint
  */
 + (nonnull instancetype)globalPointWithLatitude:(double)latitude
                                       longitude:(double)longitude;

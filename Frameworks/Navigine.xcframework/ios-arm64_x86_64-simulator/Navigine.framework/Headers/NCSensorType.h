@@ -7,7 +7,7 @@
 typedef NS_ENUM(NSInteger, NCSensorType)
 {
     /**
-     * Accelerometer sensor type. <a href="https://en.wikipedia.org/wiki/Accelerometer ">Accelerometer</a>.
+     * Accelerometer sensor type. <a href="https://en.wikipedia.org/wiki/Accelerometer">Accelerometer</a>.
      */
     NCSensorTypeACCELEROMETER,
     /**

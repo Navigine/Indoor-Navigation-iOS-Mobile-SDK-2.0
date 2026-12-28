@@ -31,7 +31,7 @@ let package = Package(
         .binaryTarget(
             name: "Navigine",
             url: "https://github.com/Navigine/Indoor-Navigation-iOS-Mobile-SDK-2.0/releases/download/v.2.31.0/Navigine.xcframework.zip",
-            checksum: "CHECKSUM_PLACEHOLDER"
+            checksum: "351d23d62a01cff3b943d8fa1cd78a4254a94b722b1baa22a59ec88bd8af4479"
         ),
         .target(
             name: "NavigineDependencies",

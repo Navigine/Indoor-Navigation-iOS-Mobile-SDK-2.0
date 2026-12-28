@@ -10,6 +10,7 @@
 @class NCMeasurementManager;
 @class NCMqttSession;
 @class NCNavigationManager;
+@class NCNavigineAuthManager;
 @class NCNavigineSdk;
 @class NCNotificationManager;
 @class NCResourceManager;
@@ -20,6 +21,7 @@
 @class NCUserLocationLayer;
 @class NCView;
 @class NCZoneManager;
+@protocol NCDomainsListener;
 
 
 /**
@@ -105,19 +107,32 @@ DEFAULT_EXPORT_ATTRIBUTE
 - (void)setUserHash:(nonnull NSString *)userHash;
 
 /**
- * Method is used to set server url
- * @param server custom server url in format: `http[s]://example.com`
+ * Sets the bootstrap origin. The SDK loads `{server}/mobile/domains` and applies auth, mobile, client and tracking URLs from the response.
+ * @param server custom origin in format: `http[s]://example.com`
  *
  * @discussion Example:
  * @code
- * // Set server URL (optional)
+ * // Set bootstrap origin; SDK loads /mobile/domains
  * [self.sdk setServer:@"https://custom.navigine.com"];
  * @endcode
  */
 - (void)setServer:(nonnull NSString *)server;
 
 /**
- * Resets SDK to the initial connection state: default production server URL, empty user hash, and a new session propagated to managers (same effect on session-aware managers as changing server or user hash). Call from the UI thread.
+ * Adds ``NCDomainsListener``.
+ * @discussion Note: Do not forget to remove listener if it is no longer needed!
+ * @discussion Note: Call from the UI thread.
+ */
+- (void)addDomainsListener:(nullable id<NCDomainsListener>)listener;
+
+/**
+ * Removes previously added ``NCDomainsListener``.
+ * @discussion Note: Call from the UI thread.
+ */
+- (void)removeDomainsListener:(nullable id<NCDomainsListener>)listener;
+
+/**
+ * Resets SDK to the initial connection state: default bootstrap origin, empty resolved service URLs until `/mobile/domains` or cache is applied, empty user hash, and a new session propagated to managers. Call from the UI thread.
  *
  * @discussion Example:
  * @code
@@ -126,6 +141,22 @@ DEFAULT_EXPORT_ATTRIBUTE
  * @endcode
  */
 - (void)reset;
+
+/**
+ * ``NCNavigineAuthManager`` instance for password, OAuth, and refresh-token login.
+ * After a successful login the SDK applies the user hash. Keep a strong reference to the manager.
+ * @return ``NCNavigineAuthManager`` instance
+ *
+ * @discussion Example:
+ * @code
+ * // Get NavigineAuthManager for password, OAuth, and refresh-token login
+ * self.authManager = [self.sdk getAuthManager];
+ * if (self.authManager) {
+ *    NSLog(@"NavigineAuthManager successfully initialized");
+ * }
+ * @endcode
+ */
+- (nullable NCNavigineAuthManager *)getAuthManager;
 
 /**
  * ``NCLocationManager`` instance, which could be used for working with the ``NCLocation``.
